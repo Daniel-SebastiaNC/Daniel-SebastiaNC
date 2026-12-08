@@ -3,7 +3,7 @@
 <h1 align="center">Hi <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px">, I'm Daniel Sebastian</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?color=FFFFFF&center=true&vCenter=true&pause=1000&width=380&lines=Back-End+Developer;Front-End+Developer;" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?color=FFFFFF&center=true&vCenter=true&pause=1000&width=380&lines=Back-End+Developer;DevSecOps;Front-End+Developer;" alt="Typing SVG" />
 </p>
 
 ## <img src="https://media2.giphy.com/media/iIGT8Y1rOYhBpdHh1C/giphy.gif" width="25"> About Me
@@ -26,7 +26,7 @@ I am a software developer specializing in backend, with experience in technologi
   </p>
   <p align="center">
     <a href="https://skillicons.dev">
-      <img src="https://skillicons.dev/icons?i=java,spring,angular,mysql,postgres,html,css,js,ts,react,nextjs,git,github,docker,linux,aws,rabbitmq,kafka,vscode,idea&perline=10" />
+      <img src="https://skillicons.dev/icons?i=java,spring,maven,angular,mysql,postgres,html,css,js,ts,npm,nodejs,nestjs,jest,react,nextjs,tailwind,git,github,docker,linux,aws,rabbitmq,kafka,vscode,idea,net,cs,rider,githubactions,azure,grafana,prometheus,kubernetes,nginx,terraform&perline=12" />
       <!--kotlin, -->
     </a>
   </p>
@@ -35,8 +35,8 @@ I am a software developer specializing in backend, with experience in technologi
 ## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30px"> GitHub Stats 
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Daniel-SebastiaNC&theme=dark&show_icons=true&hide_title=true" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Daniel-SebastiaNC&layout=compact&theme=dark" alt="Top Languages"/>
+  <img src="https://github-stats-extended.vercel.app/api?username=Daniel-SebastiaNC&theme=dark&show_icons=true&hide_title=true" alt="GitHub Stats"/>
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Daniel-SebastiaNC&layout=compact&theme=dark" alt="Top Languages"/>
 </div>
 
 ## <img src='https://raw.githubusercontent.com/ShahriarShafin/ShahriarShafin/main/Assets/handshake.gif' width="30px"> Contact Me
